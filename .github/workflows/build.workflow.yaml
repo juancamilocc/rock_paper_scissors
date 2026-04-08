@@ -14,6 +14,8 @@ jobs:
     - name: Checkout Repository
       uses: actions/checkout@v4
 
+
+    # Test
     - name: Docker Login
       run: echo "$DOCKER_PASSWORD" | docker login --username "$DOCKER_USERNAME" --password-stdin
 
